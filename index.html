@@ -12,7 +12,7 @@
   <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="theme-lime">
+<body class="theme-blue">
   <header class="site-header">
     <nav class="navbar container" aria-label="Barra de navegación">
       <a href="#inicio" class="logo">HandGrip Kit</a>
@@ -21,6 +21,7 @@
         <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
         <li role="none"><a role="menuitem" href="#productos">Nuestros Productos</a></li>
         <li role="none"><a role="menuitem" href="#equipo">Nuestro Equipo</a></li>
+        <li role="none"><a role="menuitem" href="#testimonios">Testimonios</a></li>
         <li role="none"><a role="menuitem" href="#contacto">Contacto</a></li>
       </ul>
     </nav>
@@ -39,7 +40,7 @@
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1526406915892-0b3da62b2e2b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b5f2f6c5a9b6d3f2b3c4d6e1f0b7a6c" alt="Entrenamiento de agarre" />
+          <img src="assets/images/prod-1.jpg" alt="HandGrip kit" loading="lazy" />
         </div>
       </div>
     </section>
@@ -48,24 +49,19 @@
     <section id="productos" class="products section section--contrast" aria-labelledby="productos-title">
       <div class="container">
         <h2 id="productos-title" class="section-title reveal" data-reveal="up">Nuestros Productos</h2>
-        <p class="section-sub reveal" data-reveal="up" data-delay="80">Diseñados para potenciar entrenamiento y rehabilitación: tres soluciones modulares y complementarias.</p>
+        <p class="section-sub reveal" data-reveal="up" data-delay="80">Diseñados para potenciar entrenamiento y rehabilitación: soluciones modulares e ilustrativas.</p>
 
         <div class="products-grid">
-          <!-- 1. Guante -->
+          <!-- 1. Guante (HandGrip) -->
           <article class="product-card reveal" data-reveal="up" data-delay="120" role="article" aria-labelledby="p1-title">
             <div class="product-media">
-              <svg class="product-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0.9"/></linearGradient></defs>
-                <rect x="0" y="0" width="64" height="64" rx="12" fill="url(#g1)"></rect>
-                <path d="M18 34c0-6 3-10 8-11l1-6c0-3 4-5 7-4 3 1 4 4 3 7l-1 9" stroke="#081017" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                <path d="M14 40c0-8 6-12 12-12s10 6 16 6 8 6 8 10v2H14v-6z" stroke="#081017" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-              </svg>
+              <img src="assets/images/prod-1-thumb.jpg" data-src="assets/images/prod-1.jpg" alt="Guante imantado ergonómico" loading="lazy">
             </div>
             <div class="product-body">
-              <h3 id="p1-title">Guante imantado ergonómico</h3>
-              <p class="product-desc">Facilita la toma en ejercicios de empuje y rehabilitación.</p>
+              <h3 id="p1-title">HandGrip — Guante magnético</h3>
+              <p class="product-desc">Guante magnético diseñado para mejorar el agarre en entrenamientos y rehabilitación.</p>
               <div class="product-actions">
-                <a class="btn btn-outline" href="#p1-details" aria-label="Ver más sobre Guante imantado">Ver más</a>
+                <button class="btn btn-outline" data-open-modal="modal-prod-1">Ver más</button>
               </div>
             </div>
           </article>
@@ -73,20 +69,13 @@
           <!-- 2. Cilindro -->
           <article class="product-card reveal" data-reveal="up" data-delay="180" role="article" aria-labelledby="p2-title">
             <div class="product-media">
-              <svg class="product-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                <defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0.9"/></linearGradient></defs>
-                <rect x="0" y="0" width="64" height="64" rx="12" fill="url(#g2)"></rect>
-                <rect x="10" y="26" width="44" height="12" rx="3" stroke="#081017" stroke-width="2" fill="none"/>
-                <circle cx="22" cy="32" r="2.2" fill="#081017"/>
-                <circle cx="42" cy="32" r="2.2" fill="#081017"/>
-                <path d="M8 28v8M56 28v8" stroke="#081017" stroke-width="1.6" stroke-linecap="round"/>
-              </svg>
+              <img src="assets/images/prod-2-thumb.jpg" data-src="assets/images/prod-2.jpg" alt="Cilindro magnético adaptador" loading="lazy">
             </div>
             <div class="product-body">
               <h3 id="p2-title">Cilindro magnético adaptador</h3>
               <p class="product-desc">Permite ajustar el agarre a barras y mancuernas de cualquier tipo.</p>
               <div class="product-actions">
-                <a class="btn btn-outline" href="#p2-details" aria-label="Ver más sobre Cilindro magnético">Ver más</a>
+                <button class="btn btn-outline" data-open-modal="modal-prod-2">Ver más</button>
               </div>
             </div>
           </article>
@@ -94,19 +83,13 @@
           <!-- 3. Soga -->
           <article class="product-card reveal" data-reveal="up" data-delay="240" role="article" aria-labelledby="p3-title">
             <div class="product-media">
-              <svg class="product-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                <defs><linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0.9"/></linearGradient></defs>
-                <rect x="0" y="0" width="64" height="64" rx="12" fill="url(#g3)"></rect>
-                <path d="M20 38c3-6 8-10 16-12 6-1 12 1 15 6" stroke="#081017" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                <path d="M28 20c0 4-2 8-6 10" stroke="#081017" stroke-width="2" stroke-linecap="round" fill="none"/>
-                <circle cx="44" cy="16" r="3" fill="#081017"/>
-              </svg>
+              <img src="assets/images/prod-3-thumb.jpg" data-src="assets/images/prod-3.jpg" alt="Sistema de agarre con soga" loading="lazy">
             </div>
             <div class="product-body">
               <h3 id="p3-title">Sistema de agarre con soga</h3>
               <p class="product-desc">Ideal para ejercicios de tracción, asistencia o readaptación funcional.</p>
               <div class="product-actions">
-                <a class="btn btn-outline" href="#p3-details" aria-label="Ver más sobre Sistema con soga">Ver más</a>
+                <button class="btn btn-outline" data-open-modal="modal-prod-3">Ver más</button>
               </div>
             </div>
           </article>
@@ -121,60 +104,96 @@
         <p class="section-sub reveal" data-reveal="up" data-delay="60">Equipo multidisciplinario: entrenadores, preparadores físicos, kinesiólogos y especialistas en rehabilitación y diseño funcional.</p>
 
         <ul class="team-grid">
+          <!-- Agustín (nuevo según tu envío) -->
+          <li class="team-card reveal" data-reveal="up" data-delay="100">
+            <img class="avatar" src="assets/images/team-agustin.jpg" alt="Agustín — Profesor en Educación Física" loading="lazy"/>
+            <div class="team-info">
+              <h3>Agustín</h3>
+              <span class="role-badge">Profesor en Educación Física — Entrenador</span>
+              <p class="muted">Entrenador con 10 años de experiencia en entrenamiento funcional y readaptación, especializado en fuerza de agarre y técnica.</p>
+            </div>
+          </li>
+
+          <!-- Resto del equipo (puedes ajustar/editar) -->
           <li class="team-card reveal" data-reveal="up" data-delay="120">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=12" alt="Diego Martínez — Entrenador"/>
+            <img class="avatar" src="assets/images/team-diego.jpg" alt="Diego Martínez — Entrenador" loading="lazy"/>
             <div class="team-info">
               <h3>Diego Martínez</h3>
               <span class="role-badge">Entrenador</span>
-              <p class="muted">Especialista en fuerza funcional y técnica de agarre. Diseña protocolos para optimizar rendimiento y prevenir lesiones.</p>
+              <p class="muted">Especialista en fuerza funcional y técnica de agarre.</p>
             </div>
           </li>
 
           <li class="team-card reveal" data-reveal="up" data-delay="140">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=47" alt="Sofía López — Preparadora física"/>
+            <img class="avatar" src="assets/images/team-sofia.jpg" alt="Sofía López — Preparadora física" loading="lazy"/>
             <div class="team-info">
               <h3>Sofía López</h3>
               <span class="role-badge">Preparadora física</span>
-              <p class="muted">Programación de fuerza y acondicionamiento específico para atletas y pacientes en readaptación.</p>
+              <p class="muted">Programación de fuerza y acondicionamiento específico.</p>
             </div>
           </li>
 
           <li class="team-card reveal" data-reveal="up" data-delay="160">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=29" alt="Mateo García — Kinesiólogo"/>
+            <img class="avatar" src="assets/images/team-mateo.jpg" alt="Mateo García — Kinesiólogo" loading="lazy"/>
             <div class="team-info">
               <h3>Mateo García</h3>
               <span class="role-badge">Kinesiólogo</span>
-              <p class="muted">Especializado en rehabilitación post-operatoria y recuperación de la funcionalidad de la mano y antebrazo.</p>
+              <p class="muted">Rehabilitación post-operatoria y recuperación de la funcionalidad de la mano.</p>
             </div>
           </li>
 
           <li class="team-card reveal" data-reveal="up" data-delay="180">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=32" alt="Valentina Ruiz — Especialista en rehabilitación"/>
+            <img class="avatar" src="assets/images/team-valentina.jpg" alt="Valentina Ruiz — Especialista en rehabilitación" loading="lazy"/>
             <div class="team-info">
               <h3>Valentina Ruiz</h3>
               <span class="role-badge">Especialista en rehabilitación</span>
-              <p class="muted">Focalizada en readaptación funcional y terapia manual para la recuperación del gesto deportivo.</p>
+              <p class="muted">Readaptación funcional y terapia manual.</p>
             </div>
           </li>
 
           <li class="team-card reveal" data-reveal="up" data-delay="200">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=56" alt="Lucas Fernández — Preparador físico"/>
+            <img class="avatar" src="assets/images/team-lucas.jpg" alt="Lucas Fernández — Preparador físico" loading="lazy"/>
             <div class="team-info">
               <h3>Lucas Fernández</h3>
               <span class="role-badge">Preparador físico</span>
-              <p class="muted">Foco en prevención de lesiones, cargas progresivas y planificación para la readaptación deportiva.</p>
+              <p class="muted">Prevención de lesiones y planificación de cargas.</p>
             </div>
           </li>
 
           <li class="team-card reveal" data-reveal="up" data-delay="220">
-            <img class="avatar" src="https://i.pravatar.cc/300?img=65" alt="Camila Torres — Diseño funcional"/>
+            <img class="avatar" src="assets/images/team-camila.jpg" alt="Camila Torres — Diseño funcional" loading="lazy"/>
             <div class="team-info">
               <h3>Camila Torres</h3>
               <span class="role-badge">Diseño funcional</span>
-              <p class="muted">Ingeniera en diseño de producto: ergonomía, usabilidad y desarrollo de soluciones adaptativas para el kit.</p>
+              <p class="muted">Ergonomía y desarrollo de soluciones adaptativas para el kit.</p>
             </div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials section" aria-labelledby="testimonios-title">
+      <div class="container">
+        <h2 id="testimonios-title" class="section-title reveal" data-reveal="up">Testimonios</h2>
+        <p class="section-sub reveal" data-reveal="up" data-delay="60">Qué dicen quienes probaron HandGrip Kit.</p>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal" data-reveal="up" data-delay="100">
+            <p class="quote">"Me ayudó a recuperar la confianza y la fuerza en la mano tras la lesión. Muy recomendable."</p>
+            <p class="attribution">— Mariana, paciente de rehabilitación</p>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="up" data-delay="140">
+            <p class="quote">"Excelente complemento para la actuación en gimnasio: sensación de seguridad y progreso rápido."</p>
+            <p class="attribution">— Joaquín, preparador físico</p>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="up" data-delay="180">
+            <p class="quote">"Práctico y bien diseñado. Facilita el trabajo de agarre en distintos ejercicios."</p>
+            <p class="attribution">— Laura, entrenadora</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -217,6 +236,85 @@
     </section>
   </main>
 
+  <!-- Product modals (accesibles) -->
+  <div class="modals">
+    <!-- Modal 1: HandGrip -->
+    <dialog id="modal-prod-1" class="product-modal" aria-labelledby="modal-prod-1-title">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img src="assets/images/prod-1.jpg" alt="HandGrip — guante magnético" loading="lazy">
+        </div>
+        <div class="modal-body">
+          <h3 id="modal-prod-1-title">HandGrip — solución imantada</h3>
+          <p class="muted">Guante magnético para un mejor agarre de dispositivos y barras.</p>
+          <p>Descripción detallada: El guante imantado cuenta con anclajes magnéticos calibrados, relleno ergonómico y ajuste por velcro. Diseñado para sesiones de fuerza y recuperación, reduce compensaciones y mejora la transferencia de fuerza.</p>
+          <p><strong>Beneficios:</strong></p>
+          <ul>
+            <li>Mejora la seguridad en agarre</li>
+            <li>Reduce la fatiga y compensaciones</li>
+            <li>Compatible con barras, mancuernas y empuñaduras adaptadas</li>
+          </ul>
+          <p class="price"><strong>Precio por separado:</strong> ARS 300.000<br><strong>Precio en kit (20% ahorro):</strong> ARS 240.000 (IVA incluido)</p>
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#">Solicitar demo</a>
+            <a class="btn btn-outline" href="#">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Modal 2 -->
+    <dialog id="modal-prod-2" class="product-modal" aria-labelledby="modal-prod-2-title">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img src="assets/images/prod-2.jpg" alt="Cilindro magnético adaptador" loading="lazy">
+        </div>
+        <div class="modal-body">
+          <h3 id="modal-prod-2-title">Cilindro magnético adaptador</h3>
+          <p class="muted">Permite ajustar el agarre a barras y mancuernas de cualquier tipo.</p>
+          <p>Descripción detallada: El cilindro magnético se acopla mediante anillos y ofrece un diámetro regulable. Ideal para transformar barras finas en agarres gruesos y mejorar la estabilidad en levantamientos y ejercicios de rehabilitación.</p>
+          <ul>
+            <li>Material: aluminio anodizado</li>
+            <li>Compatibilidad: barras de 20 mm a 40 mm</li>
+            <li>Peso aproximado: 220 g</li>
+          </ul>
+          <p class="price"><strong>Precio por separado:</strong> ARS 7.200</p>
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#">Solicitar demo</a>
+            <a class="btn btn-outline" href="#">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Modal 3 -->
+    <dialog id="modal-prod-3" class="product-modal" aria-labelledby="modal-prod-3-title">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img src="assets/images/prod-3.jpg" alt="Sistema de agarre con soga" loading="lazy">
+        </div>
+        <div class="modal-body">
+          <h3 id="modal-prod-3-title">Sistema de agarre con soga</h3>
+          <p class="muted">Ideal para ejercicios de tracción, asistencia o readaptación funcional.</p>
+          <p>Descripción detallada: Sistema versátil con soga reforzada y empuñadura intercambiable que permite ejercicios de tracción, suspensiones y asistencia. Se integra fácilmente en estaciones de entrenamiento y sesiones de fisioterapia.</p>
+          <ul>
+            <li>Material: cuerda reforzada + empuñadura antideslizante</li>
+            <li>Longitud: 180 cm ajustable</li>
+            <li>Peso aproximado: 300 g</li>
+          </ul>
+          <p class="price"><strong>Precio por separado:</strong> ARS 9.400</p>
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#">Solicitar demo</a>
+            <a class="btn btn-outline" href="#">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </div>
+
   <!-- Footer oscuro -->
   <footer class="site-footer site-footer-dark" role="contentinfo">
     <div class="container footer-inner">
@@ -233,17 +331,9 @@
         </nav>
 
         <div class="socials" aria-label="Redes sociales">
-          <a class="social-link" href="#" aria-label="Instagram HandGrip" title="Instagram">
-            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.1" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
-          </a>
-
-          <a class="social-link" href="#" aria-label="LinkedIn HandGrip" title="LinkedIn">
-            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 10v7M7 7v.01M12 17v-4c0-1.1.9-2 2-2s2 .9 2 2v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-          </a>
-
-          <a class="social-link" href="#" aria-label="YouTube HandGrip" title="YouTube">
-            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9l5 3-5 3V9z" fill="currentColor"/></svg>
-          </a>
+          <a class="social-link" href="#" aria-label="Instagram HandGrip" title="Instagram">IG</a>
+          <a class="social-link" href="#" aria-label="LinkedIn HandGrip" title="LinkedIn">LI</a>
+          <a class="social-link" href="#" aria-label="YouTube HandGrip" title="YouTube">YT</a>
         </div>
       </div>
     </div>
@@ -282,7 +372,62 @@
       reveals.forEach((el) => observer.observe(el));
     })();
 
-    // Form validation + submit handling (simulado)
+    // Modal logic (using <dialog> when available, fallback to custom)
+    (function() {
+      function openModal(id) {
+        const dlg = document.getElementById(id);
+        if (!dlg) return;
+        if (typeof dlg.showModal === 'function') {
+          dlg.showModal();
+        } else {
+          dlg.classList.add('open');
+        }
+      }
+      function closeModal(dlg) {
+        if (!dlg) return;
+        if (typeof dlg.close === 'function' && dlg.open) {
+          dlg.close();
+        } else {
+          dlg.classList.remove('open');
+        }
+      }
+
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn.dataset.openModal));
+      });
+
+      document.querySelectorAll('.modal-close').forEach(btn => {
+        btn.addEventListener('click', (e) => { const dlg = btn.closest('dialog'); closeModal(dlg); });
+      });
+
+      // Close dialog on backdrop click or Esc
+      document.addEventListener('click', (e) => {
+        if (e.target.tagName === 'DIALOG' && e.target.classList.contains('product-modal')) {
+          closeModal(e.target);
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('dialog.product-modal').forEach(d => closeModal(d));
+        }
+      });
+    })();
+
+    // Lazy-load modal images when a modal opens
+    (function() {
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.openModal;
+          const dlg = document.getElementById(id);
+          if (!dlg) return;
+          dlg.querySelectorAll('img[data-src]').forEach(img => {
+            if (img.dataset.src) img.src = img.dataset.src;
+          });
+        });
+      });
+    })();
+
+    // Form validation (basic)
     (function() {
       const form = document.getElementById('contact-form');
       if (!form) return;
@@ -299,7 +444,7 @@
         mensaje: document.getElementById('error-mensaje')
       };
 
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
 
       function validateField(field) {
         const name = field.name;
